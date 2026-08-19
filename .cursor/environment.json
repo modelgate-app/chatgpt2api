@@ -1,6 +1,7 @@
 {
   "name": "chatgpt2api",
   "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/start.sh",
   "terminals": [
     {
       "name": "backend",
