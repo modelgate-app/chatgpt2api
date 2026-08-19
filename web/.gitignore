@@ -2,6 +2,8 @@
 
 # dependencies
 /node_modules
+# this repo uses bun.lock; the Cloud Agent install script uses npm, so ignore its lockfile
+/package-lock.json
 /.pnp
 .pnp.*
 .yarn/*
