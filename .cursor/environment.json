@@ -1,0 +1,20 @@
+{
+  "name": "chatgpt2api",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "backend",
+      "command": "export PATH=\"$HOME/.local/bin:$PATH\"; uv run uvicorn main:app --host 0.0.0.0 --port 8000 --reload",
+      "description": "FastAPI backend on :8000 serving the OpenAI-compatible API and the built admin panel."
+    },
+    {
+      "name": "web",
+      "command": "cd web && npm run dev",
+      "description": "Next.js admin panel dev server on :3000 (hot reload; calls the backend at 127.0.0.1:8000)."
+    }
+  ],
+  "ports": [
+    { "name": "backend api + panel", "port": 8000 },
+    { "name": "web dev server", "port": 3000 }
+  ]
+}
